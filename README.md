@@ -38,5 +38,5 @@ Contact Us
 If you have any questions about this Privacy Policy, please contact:
 
 Rayhan Shahrear
-Email: (your contact email here)
+Email: (dr.rayhan.shahrear@gmail.com)
 © 2026 Rayhan Shahrear. All rights reserved.
